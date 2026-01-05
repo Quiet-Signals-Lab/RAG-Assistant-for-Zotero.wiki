@@ -13,7 +13,8 @@ mkdir -p ~/.zotero-llm/profiles/default/chroma && echo '{"id":"default","name":"
 ```
 
 On Windows (in PowerShell - press Win+X and select "Windows PowerShell"): 
-```New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.zotero-llm\profiles\default\chroma" | Out-Null; $timestamp = (Get-Date).ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ss") + "Z"; Set-Content -Path "$env:USERPROFILE\.zotero-llm\profiles\default\profile.json" -Value "{`"id`":`"default`",`"name`":`"Default Profile`",`"description`":`"`",`"createdAt`":`"$timestamp`",`"updatedAt`":`"$timestamp`",`"version`":`"1.0`"}"; Set-Content -Path "$env:USERPROFILE\.zotero-llm\profiles\default\settings.json" -Value "{}"; Set-Content -Path "$env:USERPROFILE\.zotero-llm\profiles\default\sessions.json" -Value "{`"sessions`":{},`"currentSessionId`":null}"; Set-Content -Path "$env:USERPROFILE\.zotero-llm\active_profile.json" -Value "{`"activeProfileId`":`"default`"}"
+```
+New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.zotero-llm\profiles\default\chroma" | Out-Null; $timestamp = (Get-Date).ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ss") + "Z"; Set-Content -Path "$env:USERPROFILE\.zotero-llm\profiles\default\profile.json" -Value "{`"id`":`"default`",`"name`":`"Default Profile`",`"description`":`"`",`"createdAt`":`"$timestamp`",`"updatedAt`":`"$timestamp`",`"version`":`"1.0`"}"; Set-Content -Path "$env:USERPROFILE\.zotero-llm\profiles\default\settings.json" -Value "{}"; Set-Content -Path "$env:USERPROFILE\.zotero-llm\profiles\default\sessions.json" -Value "{`"sessions`":{},`"currentSessionId`":null}"; Set-Content -Path "$env:USERPROFILE\.zotero-llm\active_profile.json" -Value "{`"activeProfileId`":`"default`"}"
 ```
 
 After running the appropriate command for your platform, restart the application.
