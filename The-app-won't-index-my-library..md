@@ -1,0 +1,1 @@
+Make sure that your Zotero client is completely closed before you start indexing. Otherwise the RAG app will not not be able to access its SQLite database.
